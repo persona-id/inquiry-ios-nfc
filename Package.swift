@@ -13,8 +13,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "PersonaNfc",
-      url: "https://storage.googleapis.com/sdk.withpersona.com/ios/v2/releases/4.0.2-beta.2/PersonaNfc.xcframework.zip",
-      checksum: "4eec66eafe8e1ed81abb3c4c5a0ec07cee2779c685a7c36abc75a10386074f3f"
+      url: "https://github.com/persona-id/inquiry-ios-nfc/releases/download/4.0.2-RC/PersonaNfc.xcframework.zip",
+      checksum: "d99bd53d592c942470690e89c892efe1899a64cf12f13501e08b24f1fe7f59be"
     )
   ]
 )
